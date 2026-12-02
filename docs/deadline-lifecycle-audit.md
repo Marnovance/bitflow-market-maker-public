@@ -32,4 +32,6 @@ npm run typecheck
 npm run build
 ```
 
-Apply the unchanged test file to `ea8e689` to reproduce red; use `a447820` for green. The local Windows run has 20/20 new tests passing, and typecheck/build pass. The complete suite has two existing POSIX-mode assertions failing on Windows (`console.test.ts`); the unchanged suite reproduces those same failures with this new file excluded. Linux full-suite verification is still required before this entry can claim all bounty checks pass. Raw outputs accompany the prepared delivery.
+Apply the unchanged test file to `ea8e689` to reproduce red; use `a447820` for green. The local Windows run has 20/20 new tests passing, and typecheck/build pass. The complete suite has two existing POSIX-mode assertions failing on Windows (`console.test.ts`); the unchanged suite reproduces those same failures with this new file excluded.
+
+**Linux verification passed** on public commit `a998a65f75c51ffd5a36a020bf4204f179039b84`: npm ci, the full npm test suite, npm run typecheck, npm run build, and the UI dependency install/build all succeeded. [Public CI run and output](https://github.com/Marnovance/bitflow-market-maker-public/actions/runs/46827078886). The published test matches SHA-256 `8362d2af25ecda209a3a4811129ecd114fcaf428e83d7745a0be8f3bd092d22c`. [Old-code output](old-focused.txt) and [fixed-code output](fixed-focused.txt) record the real local comparison; only local machine paths and hostname were redacted.
