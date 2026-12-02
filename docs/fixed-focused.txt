@@ -1,0 +1,104 @@
+Local machine paths and hostname redacted; test results unchanged.
+fixed-focused
+UTC: 2026-12-02T06:39:31.535Z
+Commit: adeee663b1965eb12aacae703f7391ee1d41700e
+Node: v24.22.3
+Test SHA256: 8362d2af25ecda209a3a4811129ecd114fcaf428e83d7745a0be8f3bd092d22c
+Command: node node_modules/vitest/vitest.mjs run test/deadlineLifecycle.audit.test.ts --reporter=verbose
+Exit: 0
+
+
+ RUN  v4.1.12 <fixed-checkout>
+
+stdout | test/deadlineLifecycle.audit.test.ts
+◇ injected env (0) from .offline-verification-no-wallet // tip: ◈ encrypted .env [www.dotenvx.com]
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > add, TTL 120: original and all three replacements preserve intent and sign-time deadline
+[deadline-audit] {"action":"add","mode":"fourth","ttl":120,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":4,"argumentJsonCharacters":1135,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > add, TTL 600: original and all three replacements preserve intent and sign-time deadline
+[deadline-audit] {"action":"add","mode":"fourth","ttl":600,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796127002,1796127122,1796127242,1796127362],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":4,"argumentJsonCharacters":1135,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > swap-x, TTL 120: original and all three replacements preserve intent and sign-time deadline
+[deadline-audit] {"action":"swap-x","mode":"fourth","ttl":120,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":2,"argumentJsonCharacters":733,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > swap-x, TTL 600: original and all three replacements preserve intent and sign-time deadline
+[deadline-audit] {"action":"swap-x","mode":"fourth","ttl":600,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796127002,1796127122,1796127242,1796127362],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":2,"argumentJsonCharacters":733,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > swap-y, TTL 120: original and all three replacements preserve intent and sign-time deadline
+[deadline-audit] {"action":"swap-y","mode":"fourth","ttl":120,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":2,"argumentJsonCharacters":733,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > swap-y, TTL 600: original and all three replacements preserve intent and sign-time deadline
+[deadline-audit] {"action":"swap-y","mode":"fourth","ttl":600,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796127002,1796127122,1796127242,1796127362],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":2,"argumentJsonCharacters":733,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > withdraw-1, TTL 120: original and all three replacements preserve intent and sign-time deadline
+[deadline-audit] {"action":"withdraw-1","mode":"fourth","ttl":120,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":4,"argumentJsonCharacters":641,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > withdraw-1, TTL 600: original and all three replacements preserve intent and sign-time deadline
+[deadline-audit] {"action":"withdraw-1","mode":"fourth","ttl":600,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796127002,1796127122,1796127242,1796127362],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":4,"argumentJsonCharacters":641,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > withdraw-64, TTL 120: original and all three replacements preserve intent and sign-time deadline
+[deadline-audit] {"action":"withdraw-64","mode":"fourth","ttl":120,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":67,"argumentJsonCharacters":21194,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > withdraw-64, TTL 600: original and all three replacements preserve intent and sign-time deadline
+[deadline-audit] {"action":"withdraw-64","mode":"fourth","ttl":600,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796127002,1796127122,1796127242,1796127362],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":67,"argumentJsonCharacters":21194,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > original confirmation during replacement broadcast resolves the original once
+[deadline-audit] {"action":"withdraw-64","mode":"confirm-race","ttl":600,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522],"deadlines":[1796127002,1796127122],"fees":["50000n","75000n"],"postConditionCount":67,"argumentJsonCharacters":21194,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000001","status":"success","fee":"75000n","bumps":1},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > one failed status lookup recovers without a duplicate result
+[deadline-audit] {"action":"add","mode":"lookup-once","ttl":120,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":4,"argumentJsonCharacters":1135,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > persistent lookup failure remains a bounded timeout rather than a thrown exception
+[deadline-audit] {"action":"swap-x","mode":"lookup-always","ttl":120,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":2,"argumentJsonCharacters":733,"result":{"ok":false,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"timeout","fee":"150000n","bumps":3},"minedCount":0}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > wall/chain skew -45s: re-stamping uses wall time, while the chain enforces its own time
+[deadline-audit] {"action":"withdraw-64","mode":"fourth","ttl":120,"chainSkewSeconds":-45,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":67,"argumentJsonCharacters":21194,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > wall/chain skew 45s: re-stamping uses wall time, while the chain enforces its own time
+[deadline-audit] {"action":"withdraw-64","mode":"fourth","ttl":120,"chainSkewSeconds":45,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":67,"argumentJsonCharacters":21194,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > wall/chain skew 150s: re-stamping uses wall time, while the chain enforces its own time
+[deadline-audit] {"action":"withdraw-64","mode":"fourth","ttl":120,"chainSkewSeconds":150,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":67,"argumentJsonCharacters":21194,"result":{"ok":false,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"abort_by_response","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > the fee cap ends retries early without raising the maximum
+[deadline-audit] {"action":"withdraw-1","mode":"cap","ttl":120,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642],"deadlines":[1796126522,1796126642,1796126762],"fees":["50000n","75000n","112500n"],"postConditionCount":4,"argumentJsonCharacters":641,"result":{"ok":false,"txId":"0x0000000000000000000000000000000000000000000000000000000000000003","status":"timeout_max_fee","fee":"112500n","bumps":2},"minedCount":0}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > the simulated router accepts chain time equal to the signed deadline
+[deadline-audit] {"action":"swap-y","mode":"inclusive-boundary","ttl":120,"chainSkewSeconds":10,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":2,"argumentJsonCharacters":733,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > last replacement can remain pending past return and then expire on the chain
+[deadline-audit] {"action":"withdraw-64","mode":"late-last","ttl":120,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":67,"argumentJsonCharacters":21194,"result":{"ok":false,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"timeout","fee":"150000n","bumps":3},"minedCount":0}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > a large and a small withdrawal use the same deadline rule despite different payload sizes
+[deadline-audit] {"action":"withdraw-1","mode":"fourth","ttl":120,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":4,"argumentJsonCharacters":641,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+stdout | test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > a large and a small withdrawal use the same deadline rule despite different payload sizes
+[deadline-audit] {"action":"withdraw-64","mode":"fourth","ttl":120,"chainSkewSeconds":0,"signedSeconds":[1796126402,1796126522,1796126642,1796126762],"deadlines":[1796126522,1796126642,1796126762,1796126882],"fees":["50000n","75000n","112500n","150000n"],"postConditionCount":67,"argumentJsonCharacters":21194,"result":{"ok":true,"txId":"0x0000000000000000000000000000000000000000000000000000000000000004","status":"success","fee":"150000n","bumps":3},"minedCount":1}
+
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > add, TTL 120: original and all three replacements preserve intent and sign-time deadline 9ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > add, TTL 600: original and all three replacements preserve intent and sign-time deadline 2ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > swap-x, TTL 120: original and all three replacements preserve intent and sign-time deadline 3ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > swap-x, TTL 600: original and all three replacements preserve intent and sign-time deadline 2ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > swap-y, TTL 120: original and all three replacements preserve intent and sign-time deadline 3ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > swap-y, TTL 600: original and all three replacements preserve intent and sign-time deadline 2ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > withdraw-1, TTL 120: original and all three replacements preserve intent and sign-time deadline 2ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > withdraw-1, TTL 600: original and all three replacements preserve intent and sign-time deadline 2ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > withdraw-64, TTL 120: original and all three replacements preserve intent and sign-time deadline 8ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > withdraw-64, TTL 600: original and all three replacements preserve intent and sign-time deadline 7ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > original confirmation during replacement broadcast resolves the original once 5ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > one failed status lookup recovers without a duplicate result 2ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > persistent lookup failure remains a bounded timeout rather than a thrown exception 2ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > wall/chain skew -45s: re-stamping uses wall time, while the chain enforces its own time 7ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > wall/chain skew 45s: re-stamping uses wall time, while the chain enforces its own time 9ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > wall/chain skew 150s: re-stamping uses wall time, while the chain enforces its own time 6ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > the fee cap ends retries early without raising the maximum 2ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > the simulated router accepts chain time equal to the signed deadline 2ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > last replacement can remain pending past return and then expire on the chain 6ms
+ ✓ test/deadlineLifecycle.audit.test.ts > PR 14: real retry lifecycle against a small simulated chain > a large and a small withdrawal use the same deadline rule despite different payload sizes 9ms
+
+ Test Files  1 passed (1)
+      Tests  20 passed (20)
+   Start at  01:39:32
+   Duration  697ms (transform 121ms, setup 0ms, import 378ms, tests 91ms, environment 0ms)
+
